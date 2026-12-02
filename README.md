@@ -88,4 +88,7 @@ Gleiche Schnittstelle wie beim Billard, damit das Modul „arena“ alle Spiele 
 | `INTEGRATION_API_KEY` | Schlüssel für `Authorization: Bearer …`; ohne ihn ist die Schnittstelle aus |
 | `INTEGRATION_WEBHOOK_SECRET` | Geheimnis für die Signatur der Ereignisse |
 | `FRAME_ANCESTORS` | wer das Spiel einbetten darf (CSP `frame-ancestors`), Standard `'self'` |
+| `MAX_PLAYERS` | Obergrenze für gleichzeitig bekannte Spieler, Standard 500 |
+| `MAX_CONNECTIONS_PER_IP` | gleichzeitige WebSocket-Verbindungen je Adresse, Standard 0 (aus) |
+| `TRUST_PROXY` | `1`, wenn ein Reverse Proxy davorsteht: Adresse des Besuchers aus `X-Forwarded-For` (letzter Eintrag). Ohne das zählen alle Besucher als eine Adresse, `MAX_CONNECTIONS_PER_IP` dann nicht setzen |
 | `QUICK_GAMES` | `1`: verkürzte Partien (nur für Tests) |
